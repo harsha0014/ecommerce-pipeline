@@ -1,0 +1,10 @@
+databricks-sdk
+databricks-sql-connector
+dbt-databricks
+streamlit>=1.40.0
+pandas
+plotly
+faker
+python-dotenv
+requests
+pillow

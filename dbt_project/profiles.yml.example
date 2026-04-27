@@ -1,0 +1,11 @@
+ecommerce_databricks:
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      host: "your-workspace.cloud.databricks.com"
+      http_path: "/sql/1.0/warehouses/your_warehouse_id"
+      token: "your_databricks_token"
+      catalog: ecommerce
+      schema: gold
+      threads: 1
